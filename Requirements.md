@@ -22,7 +22,7 @@ The plugin will be based on [RESTPluginWizard](https://github.com/electric-cloud
 
 ## Procedures Specifications
 
-### Configuration
+### createConfiguration
 
 Like many of the other ElectricFlow plugins, a configuration allows the user to specify information to connect to theTOPdesk instance:
 
@@ -35,9 +35,14 @@ Like many of the other ElectricFlow plugins, a configuration allows the user to 
 | Test Connection | | Checkbox | Yes | Boolean to test the validity of the URL and login/password combination |
 | Debug Level | | Dropdown | Error | Level of debugging information available |
 
+### deleteConfiguration
+
+this procedure deletes a previously created configuration and credential
+
 ### createChangeRequest
 
 this procedure will create a simple Change Request by using a REST call of type POST on /operatorChanges endpoint
+It requires operator access.
 
 | Parameter | Required | Type | Default | Description |
 |---|---|---|---|---|
