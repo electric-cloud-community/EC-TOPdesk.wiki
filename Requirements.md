@@ -28,7 +28,7 @@ Like many of the other ElectricFlow plugins, a configuration allows the user to 
 
 | Parameter | Required | Type | Default | Description |
 |---|---|---|---|---|
-| Configuration Name | (tick) | entry | | Name of the configuration |
+| Configuration Name | :white_check_mark: | entry | | Name of the configuration |
 | Description | | | Description of the configuration|
 | Instance |(tick) | | URL to the TOPdesk instance
 | user/password | (tick) | credential| | Provide the login information to the instance. TOPdesk also offers the use of an application token |
