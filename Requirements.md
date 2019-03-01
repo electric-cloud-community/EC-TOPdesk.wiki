@@ -55,4 +55,4 @@ It requires operator access.
 ### Links
 
 * [TOPdesk API](https://developers.topdesk.com/) documentation
-* TOPdesk EC SaaS instance: see [@lrochette](https://github.com/lrochette) or Theo for access
+* TOPdesk EC SaaS instance: contact [Laurent](mailto:lrochette@electric-cloud.com) or Theo for access
