@@ -53,4 +53,4 @@ It requires operator access.
 ### Links
 
 * [TOPdesk API](https://developers.topdesk.com/) documentation
-* [TOPdesk EC SaaS instance](https://electriccloud.topdesk.net/) for testing
+* TOPdesk EC SaaS instance: see @lrochette or Theo for access
