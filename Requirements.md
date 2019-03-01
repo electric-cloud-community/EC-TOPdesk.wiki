@@ -30,7 +30,7 @@ Like many of the other ElectricFlow plugins, a configuration allows the user to 
 |---|---|---|---|---|
 | Configuration Name | :white_check_mark: | entry | | Name of the configuration |
 | Description | | | Description of the configuration|
-| Instance |(tick) | | URL to the TOPdesk instance
+| Instance | :ballot_box_with_check: | | URL to the TOPdesk instance
 | user/password | (tick) | credential| | Provide the login information to the instance. TOPdesk also offers the use of an application token |
 | Test Connection | | Checkbox | Yes | Boolean to test the validity of the URL and login/password combination |
 | Debug Level | | Dropdown | Error | Level of debugging information available |
