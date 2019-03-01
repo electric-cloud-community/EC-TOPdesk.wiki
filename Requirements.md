@@ -4,6 +4,8 @@
 
 TOPdesk (https://www.topdesk.com) is a software company based in the Netherlands that provides call and service integration management software, either for a SaaS or hosted solution.
 
+TOPdesk Technical consultant: Theo 
+
 ## Expected Features
 
 EC-TOPdesk is intended to allow the management of TOPdesk Change Request module through Electric Flow. The basic planned expected features are:
@@ -53,4 +55,4 @@ It requires operator access.
 ### Links
 
 * [TOPdesk API](https://developers.topdesk.com/) documentation
-* TOPdesk EC SaaS instance: see @lrochette or Theo for access
+* TOPdesk EC SaaS instance: see [@lrochette](https://github.com/lrochette) or Theo for access
