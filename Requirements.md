@@ -28,10 +28,10 @@ Like many of the other ElectricFlow plugins, a configuration allows the user to 
 
 | Parameter | Required | Type | Default | Description |
 |---|---|---|---|---|
-| Configuration Name | :white_check_mark: | entry | | Name of the configuration |
+| Configuration Name | :ballot_box_with_check: | entry | | Name of the configuration |
 | Description | | | Description of the configuration|
 | Instance | :ballot_box_with_check: | | URL to the TOPdesk instance
-| user/password | (tick) | credential| | Provide the login information to the instance. TOPdesk also offers the use of an application token |
+| user/password | :ballot_box_with_check: | credential| | Provide the login information to the instance. TOPdesk also offers the use of an application token |
 | Test Connection | | Checkbox | Yes | Boolean to test the validity of the URL and login/password combination |
 | Debug Level | | Dropdown | Error | Level of debugging information available |
 
@@ -41,9 +41,9 @@ this procedure will create a simple Change Request by using a REST call of type 
 
 | Parameter | Required | Type | Default | Description |
 |---|---|---|---|---|
-| Configuration Name | (tick) | entry | | Name of the configuration to use|
-| briefDescription | (tick) | entry | | Title of the change Request |
-| payload | (tick) | textarea | | Json opayload of the ChangeRequest |
+| Configuration Name | :ballot_box_with_check: | entry | | Name of the configuration to use|
+| briefDescription | :ballot_box_with_check: | entry | | Title of the Change Request |
+| payload | :ballot_box_with_check: | textarea | | Json payload of the Change Request |
 
 ### Links
 
