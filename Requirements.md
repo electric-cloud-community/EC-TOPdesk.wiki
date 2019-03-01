@@ -16,7 +16,11 @@ EC-TOPdesk is intended to allow the management of TOPdesk Change Request module 
 
 In addition to those features, we expect a bi-directional integration from TOPdesk itself to allow for the release of a gate
 
-## Procedures Sepcifications
+## Plugin Structure
+
+The plugin will be based on [RESTPluginWizard](https://github.com/electric-cloud/RESTPluginWizard) and [PluginWizard](https://github.com/electric-cloud/PluginWizard) to allow for rapid development. It will push to the [ElectricCloud plugin catalog](https://electric-cloud.com/plugins/directory/) once it reaches maturity.
+
+## Procedures Specifications
 
 ### Configuration
 
@@ -24,4 +28,24 @@ Like many of the other ElectricFlow plugins, a configuration allows the user to 
 
 | Parameter | Required | Type | Default | Description |
 |---|---|---|---|---|
-| Configuration Name | Yes | entry | | Name of the configuration |
+| Configuration Name | (tick) | entry | | Name of the configuration |
+| Description | | | Description of the configuration|
+| Instance |(tick) | | URL to the TOPdesk instance
+| user/password | (tick) | credential| | Provide the login information to the instance. TOPdesk also offers the use of an application token |
+| Test Connection | | Checkbox | Yes | Boolean to test the validity of the URL and login/password combination |
+| Debug Level | | Dropdown | Error | Level of debugging information available |
+
+### createChangeRequest
+
+this procedure will create a simple Change Request by using a REST call of type POST on /operatorChanges endpoint
+
+| Parameter | Required | Type | Default | Description |
+|---|---|---|---|---|
+| Configuration Name | (tick) | entry | | Name of the configuration to use|
+| briefDescription | (tick) | entry | | Title of the change Request |
+| payload | (tick) | textarea | | Json opayload of the ChangeRequest |
+
+### Links
+
+* [TOPdesk API](https://developers.topdesk.com/) documentation
+* [TOPdesk EC SaaS instance](https://electriccloud.topdesk.net/) for testing
